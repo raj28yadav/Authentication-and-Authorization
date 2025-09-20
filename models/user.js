@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 const userSchema = new mongoose.Schema({
-    email : {
+    email: {
         type: String,
         required: true,
         unique: true,
@@ -11,6 +11,11 @@ const userSchema = new mongoose.Schema({
     },
     password: {
         type: String,
+        required: true,
+    },
+    role: {
+        type: String,
+        enum: ["USER", "ADMIN"],
         required: true,
     }
 });
