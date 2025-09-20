@@ -16,5 +16,8 @@ router.post("/signup", async(req, res) => {
     console.log(user);
     return res.render("success");
 });
+router.get("/login", (req, res) => {
+    return res.render("login");
+});
 
 module.exports = router;
